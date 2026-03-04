@@ -13923,3 +13923,34 @@ msgstr "Додайте текст Авторського Права сюди!"
 #: xmodule/capa/templates/codeinput.html:10
 msgid "Code Editor"
 msgstr "Редактор коду"
+
+#: lms/templates/header/navbar-not-authenticated.html:53
+#: lms/templates/header/navbar-not-authenticated.html:57
+msgid "Register for free"
+msgstr "Зареєструватися безкоштовно"
+
+msgid "Discover courses"
+msgstr "Каталог курсів"
+
+msgid "Discover"
+msgstr "Каталог курсів"
+
+#: themes/stanford-style/lms/templates/index.html:22
+#: themes/stanford-style/lms/templates/index.html:23
+msgid "Search for a course"
+msgstr "Пошук курсів"
+
+msgid "Explore course"
+msgstr "Ознайомитися з курсом"
+
+msgid "Already Enrolled"
+msgstr "Ви зараховані на курс"
+
+msgid "Classes Start"
+msgstr "Дата початку"
+
+msgid "Estimated Effort"
+msgstr "Орієнтовна тривалість курсу"
+
+msgid "Enrollment in this course is by invitation only"
+msgstr "Курс тільки за запрошенням"
